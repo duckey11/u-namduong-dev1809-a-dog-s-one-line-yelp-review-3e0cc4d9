@@ -11,7 +11,7 @@ import os
 
 ENTRY = (
     "One star. The vacuum sniffed out my favorite sock, my spare sock, "
-    "and the squeaky toy I hid under the sofa, ate all three, got praised "
+    "and the squeaky toy I hid under the sofa, devoured all three, got praised "
     "for cleaning, and somehow I am the mess."
 )
 
